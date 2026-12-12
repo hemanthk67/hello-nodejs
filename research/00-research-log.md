@@ -8,7 +8,7 @@
 | 4. Attractive 5–10-year industries | Done, provisional ranking | 2026-12-12 | same file, section 4 |
 | 5. Screen 200+ companies | Done (276 screened, 154 survive) | 2026-12-12 | research/03-screening-report.md |
 | 6. Narrow to 30–40 | Done (40) | 2026-12-12 | same file, section 3 |
-| 7. Detailed fundamentals (15–25) | Not started | | |
+| 7. Detailed fundamentals (15–25) | Done (24 analysed; 20 advance, 4 watchlist) | 2026-12-12 | research/04-detailed-fundamentals.md |
 | 8–9. Valuation, ranking | Blocked on prices and estimates | | |
 | 10–12. Portfolios, monthly plan, watchlist | Not started | | |
 
@@ -26,6 +26,8 @@
 
 - Eight companies with failed revenue data need manual check: BLK, XOM, GEV, AEP, CMCSA, AME, VMC, XEL.
 - Utilities/REITs parked, not analysed.
+
+- Phase 7 pending: insider ownership/transactions, executive pay, governance, 10-K text and risk factors, bank/insurer metrics for JPM and PGR, auditor and restatement checks.
 
 ## Network access
 Reachable: fred.stlouisfed.org, data.sec.gov, www.sec.gov, www.federalreserve.gov. Allowed but untested: home.treasury.gov, www.bls.gov, www.bea.gov. Blocked or unusable: stooq.com (JavaScript challenge), FactSet, Yahoo Finance.
