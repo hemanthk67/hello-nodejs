@@ -80,7 +80,7 @@ Metrics are measured from filings. "Flags" are mechanical warnings: *margin far 
 
 ## 4. Sector concentration in the shortlist
 
-Technology and semiconductors together are about 16 of 40 names, which is more than a diversified moderate-risk portfolio should hold. The final ranking in Phase 9 will be limited by sector caps and by correlation (AI-related names move together). Healthcare (8 names), financials (9), industrials (4), consumer (5) and energy (1) give diversification. Utilities, REITs, materials, telecom and renewables are absent: either parked, or they failed filters on growth, leverage or cash flow. That is a finding, not an oversight, but the parked group needs its own analysis before it is ruled out.
+Technology and semiconductors together are about 16 of 40 names, which is more than a diversified moderate-risk portfolio should hold. The final ranking in Phase 9 will be limited by sector caps and by correlation (AI-related names move together). Healthcare (7 names), financials (8), industrials (3), consumer (5) and energy (1) give diversification. Utilities, REITs, materials, telecom and renewables are absent: either parked, or they failed filters on growth, leverage or cash flow. That is a finding, not an oversight, but the parked group needs its own analysis before it is ruled out.
 
 ## 5. Missing and uncertain data
 
