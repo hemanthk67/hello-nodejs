@@ -1,0 +1,123 @@
+ticker,sector_group,reason
+ORCL,Software/IT,FCF not positive in 5+ of 6 years
+INTC,Semiconductors,FCF not positive in 5+ of 6 years
+AMZN,Cloud/AI infra,FCF not positive in 5+ of 6 years
+CRWD,Cybersecurity,SBC-adjusted FCF margin <5%
+PANW,Cybersecurity,operating margin <8%
+ZS,Cybersecurity,SBC-adjusted FCF margin <5%
+EQIX,Data centers,parked: utilities/REITs need FFO/regulatory analysis
+DLR,Data centers,parked: utilities/REITs need FFO/regulatory analysis
+AMT,Data centers,parked: utilities/REITs need FFO/regulatory analysis
+UNH,Healthcare services/devices,FCF margin <5%
+TMO,Healthcare services/devices,debt/FCF >6x
+DHR,Healthcare services/devices,revenue CAGR <4%
+MDT,Healthcare services/devices,revenue CAGR <4%
+JNJ,Pharma/Biotech,revenue CAGR <4%
+MRK,Pharma/Biotech,FCF not positive in 5+ of 6 years
+PFE,Pharma/Biotech,debt/FCF >6x
+AMGN,Pharma/Biotech,debt/FCF >6x
+GILD,Pharma/Biotech,revenue CAGR <4%
+BMY,Pharma/Biotech,revenue CAGR <4%
+WFC,Banks,financial: revenue CAGR <4%
+C,Banks,financial: revenue CAGR <4%
+BRK-B,Insurance/Asset mgmt,financial: ROE <10%
+AIG,Insurance/Asset mgmt,financial: net margin <10% or losses
+TSLA,Consumer discretionary,SBC-adjusted FCF margin <5%
+LOW,Consumer discretionary,revenue CAGR <4%
+NKE,Consumer discretionary,FCF margin <5%
+PG,Consumer staples,revenue CAGR <4%
+KO,Consumer staples,debt/FCF >6x
+PEP,Consumer staples,debt/FCF >6x
+COST,Consumer staples,FCF margin <5%
+WMT,Consumer staples,FCF margin <5%
+HON,Industrials,revenue CAGR <4%
+GE,Industrials,revenue CAGR <4%
+UPS,Industrials,revenue CAGR <4%
+LMT,Aerospace/Defense,revenue CAGR <4%
+RTX,Aerospace/Defense,FCF not positive in 5+ of 6 years
+NOC,Aerospace/Defense,revenue CAGR <4%
+CVX,Energy,operating margin <8%
+COP,Energy,FCF not positive in 5+ of 6 years
+KMI,Energy,debt/FCF >6x
+NEE,Renewables,FCF not positive in 5+ of 6 years
+ENPH,Renewables,SBC-adjusted FCF margin <5%
+FSLR,Renewables,FCF not positive in 5+ of 6 years
+CEG,Nuclear/power,FCF not positive in 5+ of 6 years
+VST,Nuclear/power,FCF not positive in 5+ of 6 years
+BWXT,Nuclear/power,debt/FCF >6x
+DUK,Utilities,parked: utilities/REITs need FFO/regulatory analysis
+SO,Utilities,parked: utilities/REITs need FFO/regulatory analysis
+D,Utilities,parked: utilities/REITs need FFO/regulatory analysis
+FCX,Materials,FCF margin <5%
+NUE,Materials,FCF margin <5%
+APD,Materials,FCF not positive in 5+ of 6 years
+PLD,REITs,parked: utilities/REITs need FFO/regulatory analysis
+O,REITs,parked: utilities/REITs need FFO/regulatory analysis
+PSA,REITs,parked: utilities/REITs need FFO/regulatory analysis
+WELL,REITs,parked: utilities/REITs need FFO/regulatory analysis
+T,Telecom/Media,revenue CAGR <4%
+VZ,Telecom/Media,FCF not positive in 5+ of 6 years
+CHTR,Telecom/Media,revenue CAGR <4%
+SNPS,Tech (additional),debt/FCF >6x
+WDAY,Tech (additional),FCF not positive in 5+ of 6 years
+DDOG,Tech (additional),operating margin <8%
+NET,Tech (additional),FCF not positive in 5+ of 6 years
+MDB,Tech (additional),FCF not positive in 5+ of 6 years
+APP,Tech (additional),FCF margin <5%
+CDW,Tech (additional),FCF margin <5%
+GLW,Tech (additional),FCF not positive in 5+ of 6 years
+ON,Tech (additional),operating margin <8%
+MCHP,Tech (additional),revenue CAGR <4%
+TER,Tech (additional),revenue CAGR <4%
+ENTG,Tech (additional),debt/FCF >6x
+ELV,Health (additional),FCF margin <5%
+CI,Health (additional),FCF not positive in 5+ of 6 years
+WAT,Health (additional),FCF not positive in 5+ of 6 years
+BDX,Health (additional),FCF not positive in 5+ of 6 years
+COF,Financials (additional),financial: ROE <10%
+AJG,Financials (additional),financial: ROE <10%
+ALL,Financials (additional),financial: net margin <10% or losses
+TROW,Financials (additional),financial: revenue CAGR <4%
+KKR,Financials (additional),financial: ROE <10%
+FITB,Financials (additional),financial: revenue CAGR <4%
+USB,Financials (additional),financial: revenue CAGR <4%
+YUM,Consumer (additional),debt/FCF >6x
+DPZ,Consumer (additional),revenue CAGR <4%
+MAR,Consumer (additional),FCF not positive in 5+ of 6 years
+HLT,Consumer (additional),debt/FCF >6x
+RCL,Consumer (additional),FCF not positive in 5+ of 6 years
+GM,Consumer (additional),operating margin <8%
+KMB,Consumer (additional),revenue CAGR <4%
+GIS,Consumer (additional),operating margin <8%
+KDP,Consumer (additional),debt/FCF >6x
+TGT,Consumer (additional),FCF margin <5%
+DG,Consumer (additional),operating margin <8%
+KR,Consumer (additional),FCF margin <5%
+SYY,Consumer (additional),FCF margin <5%
+URI,Industrials (additional),FCF margin <5%
+DOV,Industrials (additional),FCF not positive in 5+ of 6 years
+JCI,Industrials (additional),FCF not positive in 5+ of 6 years
+AXON,Industrials (additional),FCF margin <5%
+TDG,Industrials (additional),debt/FCF >6x
+PSX,Energy/Materials (additional),FCF not positive in 5+ of 6 years
+MPC,Energy/Materials (additional),FCF margin <5%
+VLO,Energy/Materials (additional),FCF not positive in 5+ of 6 years
+FANG,Energy/Materials (additional),FCF not positive in 5+ of 6 years
+OKE,Energy/Materials (additional),debt/FCF >6x
+LNG,Energy/Materials (additional),debt/FCF >6x
+STLD,Energy/Materials (additional),FCF not positive in 5+ of 6 years
+PPG,Energy/Materials (additional),revenue CAGR <4%
+CTVA,Energy/Materials (additional),operating margin <8%
+WEC,Utilities/Media (additional),parked: utilities/REITs need FFO/regulatory analysis
+PEG,Utilities/Media (additional),parked: utilities/REITs need FFO/regulatory analysis
+DIS,Utilities/Media (additional),parked: utilities/REITs need FFO/regulatory analysis
+NFLX,Utilities/Media (additional),parked: utilities/REITs need FFO/regulatory analysis
+CROX,Small/mid compounders,operating margin <8%
+BLK,Insurance/Asset mgmt,insufficient revenue history
+XOM,Energy,insufficient revenue history
+GEV,Nuclear/power,insufficient revenue history
+AEP,Utilities,insufficient revenue history
+CMCSA,Telecom/Media,insufficient revenue history
+AME,Industrials (additional),insufficient revenue history
+VMC,Energy/Materials (additional),insufficient revenue history
+XEL,Utilities/Media (additional),insufficient revenue history
