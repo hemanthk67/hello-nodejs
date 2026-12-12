@@ -43,7 +43,7 @@ All three come with a caution: NVDA carries high volatility and customer concent
 | GOOGL | $269 | $131 | $197 | +105% | 70 | Expensive |
 | LLY | $1,375 | $557 | $836 | +147% | 68 | Expensive |
 
-Names scoring below 65 (ADI, REGN, COST, KO, UNP) are low priority at current prices. Their businesses are real (costco and coca-cola especially), but the price leaves little room: base-case expected returns are 2.6–5.2% a year.
+Names scoring below 65 (ADI, REGN, COST, KO, UNP) are low priority at current prices. Their businesses are real (Costco and Coca-Cola especially), but the price leaves little room: base-case expected returns are about 2.6–6.9% a year.
 
 ### C. Undervalued opportunities (improving fundamentals, valuation not yet assessed)
 
