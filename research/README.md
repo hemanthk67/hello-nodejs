@@ -9,5 +9,6 @@ Read in order. All files are research models, not personalised financial advice.
 5. `05-valuation-and-ranking.md` — valuation, scores, ranking, theses
 6. `06-portfolios-and-monthly-plan.md` — three portfolios and the $1,000 monthly routine
 7. `07-watchlist-and-monitoring.md` — four lists, triggers, review schedule, open items
+8. `08-new-recurring-schedule.md` — recurring-buy schedule for the Robinhood account
 - `00-research-log.md` — status and pending verification
 - `data/` — supporting data
